@@ -1,0 +1,33 @@
+const accountId = 5551010898    // const is used to declare non-changeable variable
+let accountEmail = "sumit@example.com" // let is used to declare changeable variable
+var accountPassword = "sumit123" // var is also used to declare changeable variable - Not recommended to use var in modern JavaScript
+accountCity = "Mumbai" // No keyword is used to declare variable - Not recommended to use this approach in modern JavaScript
+
+console.log(accountId)
+console.log(accountEmail)
+console.log(accountPassword)
+console.log(accountCity)
+
+// accountId = 5551 - Type Error: Assignment to constant variable.
+
+accountEmail = "SRB@example.com" // accountEmail can be updated as it is declared with let
+accountPassword = "SRB123" // accountPassword can be updated as it is declared with var
+accountCity = "KASOL" // accountCity can be updated as it is declared without any keyword
+
+console.log(accountId);
+
+console.table([accountId, accountEmail, accountPassword, accountCity])
+
+/*
+
+Prefer not to use var 
+because it has issue in blocked scope and functional scope
+can lead to unexpected behavior in code and can cause bugs that are hard to track down.
+
+
+when we do not declare var or let to a variable - 
+then the type of that variable is global and it can be accessed from anywhere in the code, 
+which can lead to unintended consequences and make it difficult to debug issues in larger codebases. 
+It can also lead to naming conflicts if multiple variables with the same name are declared in different parts of the code.
+*/
+
